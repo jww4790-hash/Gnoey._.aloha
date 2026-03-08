@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-chelsea-blue: #034694;
+  --color-chelsea-yellow: #dba111;
+  /* Light Digital Print Theme */
+  --color-background: #f1f3f5;
+  --color-card: #ffffff;
+  --color-border: #ced4da;
+  --color-text-primary: #034694;
+  --color-text-secondary: #495057;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-chelsea-blue);
+    color: #ffffff;
+  }
+}
+
+@layer utilities {
+  .bg-dot-pattern {
+    background-image: radial-gradient(rgba(3, 70, 148, 0.25) 1.5px, transparent 1.5px);
+    background-size: 10px 10px;
+  }
+  
+  .bg-grid-pattern {
+    background-image: linear-gradient(to right, rgba(3, 70, 148, 0.1) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(3, 70, 148, 0.1) 1px, transparent 1px);
+    background-size: 100px 100px;
+  }
+}
